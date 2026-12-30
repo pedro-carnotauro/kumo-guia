@@ -1,0 +1,6 @@
+/* EB Garamond e Instrument Sans, licença SIL OFL (textos nesta pasta) */
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;font-display:swap;src:url(garamond-normal-400.woff2) format("woff2")}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(garamond-normal-600.woff2) format("woff2")}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:700;font-display:swap;src:url(garamond-normal-700.woff2) format("woff2")}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;font-display:swap;src:url(garamond-italic-400.woff2) format("woff2")}
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(instrument-normal-400_700.woff2) format("woff2")}
